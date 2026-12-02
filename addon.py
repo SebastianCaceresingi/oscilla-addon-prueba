@@ -3,7 +3,7 @@ import time
 from interfaces.base_addon import BaseAddon
 from .words import greeting
 
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 
 
 class Greeting(BaseAddon):

@@ -5,7 +5,7 @@
     "summary": "Saluda con su versión al encenderlo. Solo sirve para probar las actualizaciones.",
     "icon": "pulse",
     "author": "Prueba",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "api": 1,
     "min_oscilla": "0.1.0",
     "category": "Herramientas",
@@ -16,6 +16,14 @@
         "devices": false
     },
     "changes": [
+        {
+            "version": "0.3.0",
+            "date": "2026-12-02",
+            "highlights": [
+                "Cuatro capturas para probar el carrusel de la ficha",
+                "Una de ellas animada"
+            ]
+        },
         {
             "version": "0.2.0",
             "date": "2026-12-02",
@@ -30,6 +38,21 @@
             "highlights": [
                 "Primera versión: saluda al encenderlo"
             ]
+        }
+    ],
+    "screenshots": [
+        {
+            "file": "capturas/animada.webp",
+            "caption": "Una animada: se mueve al pasar el ratón"
+        },
+        {
+            "file": "capturas/uno.png",
+            "caption": "Una captura de 16:9"
+        },
+        "capturas/barras.jpg",
+        {
+            "file": "capturas/cuadrada.png",
+            "caption": "Una cuadrada: se ve entera, sin recortar"
         }
     ]
 }
