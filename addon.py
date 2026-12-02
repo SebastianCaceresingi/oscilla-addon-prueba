@@ -1,11 +1,14 @@
-from interfaces.base_addon import BaseAddon
+import time
 
-VERSION = "0.1.0"
+from interfaces.base_addon import BaseAddon
+from .words import greeting
+
+VERSION = "0.2.0"
 
 
 class Greeting(BaseAddon):
     def activate(self, context):
-        context.notify(f"Hola desde la {VERSION}")
+        context.notify(greeting(VERSION, time.strftime("%H:%M")))
 
     def deactivate(self):
         pass

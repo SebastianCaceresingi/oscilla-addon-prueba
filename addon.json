@@ -5,13 +5,31 @@
     "summary": "Saluda con su versión al encenderlo. Solo sirve para probar las actualizaciones.",
     "icon": "pulse",
     "author": "Prueba",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "api": 1,
     "min_oscilla": "0.1.0",
     "category": "Herramientas",
     "script": "addon.py",
-    "permissions": {"internet": false, "files": false, "devices": false},
+    "permissions": {
+        "internet": false,
+        "files": false,
+        "devices": false
+    },
     "changes": [
-        {"version": "0.1.0", "date": "2026-12-02", "highlights": ["Primera versión: saluda al encenderlo"]}
+        {
+            "version": "0.2.0",
+            "date": "2026-12-02",
+            "highlights": [
+                "El saludo dice también la hora",
+                "Un archivo nuevo, para ver el código que cambia"
+            ]
+        },
+        {
+            "version": "0.1.0",
+            "date": "2026-12-02",
+            "highlights": [
+                "Primera versión: saluda al encenderlo"
+            ]
+        }
     ]
 }
